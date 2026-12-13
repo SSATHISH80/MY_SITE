@@ -1,0 +1,5 @@
+datasource:
+  username: root
+  url: jdbc:mysql://localhost:3306/KaizenDB
+  driver-class-name: com.mysql.cj.jdbc.Driver
+  password: '#beMYSQL@24/7>'
