@@ -1,5 +1,10 @@
-datasource:
-  username: root
-  url: jdbc:mysql://localhost:3306/KaizenDB
-  driver-class-name: com.mysql.cj.jdbc.Driver
-  password: '#beMYSQL@24/7>'
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    url: jdbc:mysql://localhost:3306/KaizenDB
+    password: '#beMYSQL@24/7>'
+  jpa:
+    show-sql: 'true'
+    hibernate:
+      ddl-auto: update    
